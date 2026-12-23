@@ -1,0 +1,17 @@
+Debug/
+Release/
+.vs/
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.lst
+*.tlog
+*.suo
+*.sdf
+*.user
+*.recipe
+*.lastbuildstate
+highscore.txt
+.DS_Store
+Thumbs.db
